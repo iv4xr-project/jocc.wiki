@@ -38,7 +38,7 @@ The general steps to do UX testing with JOCC are as follows:
 
 ### The Architecture of iv4xr Emotive Testagent
 
-![Emotive Testagent](./occ_architecture.png)
+![Emotive Testagent](./docs/occ_architecture.png)
 
 The picture above shows the general architecture of an emotive test-agent. Such an agent is an instance of the class `EmotiveTestAgent`, which is a subclass of `TestAgent`. The agent has various components. Some of the key components:
 
