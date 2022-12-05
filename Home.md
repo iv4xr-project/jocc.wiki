@@ -48,7 +48,7 @@ The picture above shows the general architecture of an emotive test-agent. Such 
    This OCC-engine will need some SUT-specific model of its users. This is the UserCharacterization component.
 
 
-### PX Testing with JOCC by Example: [see here](https://github.com/iv4xr-project/jocc/tree/main/docs/occ_architecture.png)
+### PX Testing with JOCC by Example: [see here](https://github.com/iv4xr-project/jocc/blob/main/docs/occ-example.md)
 
 
 ### API References
