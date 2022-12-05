@@ -55,5 +55,5 @@ The picture above shows the general architecture of an emotive test-agent. Such 
 
 ### Relevant papers
 
-[_An Appraisal Transition System for Event-Driven Emotions in Agent-Based Player Experience Testing_](https://arxiv.org/pdf/2105.05589), Ansari, Prasetya, Dastani, Dignum, Keller. In
+[_An Appraisal Transition System for Event-Driven Emotions in Agent-Based Player Experience Testing_](https://link.springer.com/chapter/10.1007/978-3-030-97457-2_9), Ansari, Prasetya, Dastani, Dignum, Keller. In
 International Workshop on Engineering Multi-Agent Systems (EMAS), 2021.
